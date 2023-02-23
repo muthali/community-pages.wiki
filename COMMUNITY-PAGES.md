@@ -1,92 +1,180 @@
 
 
-. https://community.squadcast.com/view/knowledgebase/1348[View]
+https://community.squadcast.com/view/knowledgebase/1348
 --
-. https://community.squadcast.com/view/knowledgebase/post/5625[View]
-. https://community.squadcast.com/view/knowledgebase/post/5638[View]
-. https://community.squadcast.com/view/knowledgebase/post/5626[View]
-. https://community.squadcast.com/view/knowledgebase/post/5698[View]
-. https://community.squadcast.com/view/knowledgebase/post/5629[View]
-. https://community.squadcast.com/view/knowledgebase/post/5631[View]
-. https://community.squadcast.com/view/knowledgebase/post/5630[View]
-. https://community.squadcast.com/view/knowledgebase/post/5640[View]
-. https://community.squadcast.com/view/knowledgebase/post/5637[View]
-. https://community.squadcast.com/view/knowledgebase/post/5632[View]
-. https://community.squadcast.com/view/knowledgebase/post/5633[View]
-. https://community.squadcast.com/view/knowledgebase/post/5634[View]
-. https://community.squadcast.com/view/knowledgebase/post/5699[View]
-. https://community.squadcast.com/view/knowledgebase/post/5635[View]
-. https://community.squadcast.com/view/knowledgebase/post/5697[View]
-. https://community.squadcast.com/view/knowledgebase/post/5627[View]
-. https://community.squadcast.com/view/knowledgebase/post/5628[View]
-. https://community.squadcast.com/view/knowledgebase/post/5636[View]
-. https://community.squadcast.com/view/knowledgebase/post/5639[View]
-. https://community.squadcast.com/view/knowledgebase/1219[View]
-. https://community.squadcast.com/view/knowledgebase/post/5282[View]
-. https://community.squadcast.com/view/knowledgebase/post/5303[View]
-. https://community.squadcast.com/view/knowledgebase/1389[View]
-. https://community.squadcast.com/view/challenge/5225/aid[View]
-. https://community.squadcast.com/view/challenge/5060/question/result[View]
-. https://community.squadcast.com/view/challenge/4441/aid[View]
-. https://community.squadcast.com/view/post/0/233192[View]
-. https://community.squadcast.com/view/challenge/5109/aid[View]
-. https://community.squadcast.com/view/challenge/5107/aid[View]
-. https://community.squadcast.com/view/post/0/204128[View]
-. https://community.squadcast.com/view/post/0/204130[View]
-. https://community.squadcast.com/view/post/0/204131[View]
-. https://community.squadcast.com/view/post/0/204134[View]
-. https://community.squadcast.com/view/post/0/204139[View]
-. https://community.squadcast.com/view/post/0/205426[View]
-. https://community.squadcast.com/view/post/0/227192[View]
-. https://community.squadcast.com/view/post/0/227246[View]
-. https://community.squadcast.com/view/post/0/228875[View]
-. https://community.squadcast.com/view/post/0/171082[View]
-. https://community.squadcast.com/view/post/0/192427[View]
-. https://community.squadcast.com/view/post/0/193122[View]
-. https://community.squadcast.com/view/post/0/200102[View]
-. https://community.squadcast.com/view/post/0/202204[View]
-. https://community.squadcast.com/view/post/0/202492[View]
-. https://community.squadcast.com/view/post/0/203707[View]
-. https://community.squadcast.com/view/post/0/207537[View]
-. https://community.squadcast.com/view/post/0/207542[View]
-. https://community.squadcast.com/view/post/0/207544[View]
-. https://community.squadcast.com/view/post/0/220027[View]
-. https://community.squadcast.com/view/home[View]
-. https://community.squadcast.com/view/box?boxId=talk001&categoryIndex=99[View]
-. https://community.squadcast.com/view/box?boxId=GgeHn50iV&categoryIndex=99[View]
-. https://community.squadcast.com/view/box?boxId=MsUA96QMD&categoryIndex=99[View]
-. https://community.squadcast.com/view/box?boxId=challenge001&categoryIndex=1[View]
-. https://community.squadcast.com/view/box?boxId=event001&categoryIndex=1[View]
-. https://community.squadcast.com/view/box?boxId=knowledgeBase001&categoryIndex=99[View]
-. https://community.squadcast.com/view/post/0/191167[View]
-. https://community.squadcast.com/view/post/0/191170[View]
-. https://community.squadcast.com/view/post/0/191171[View]
-. https://community.squadcast.com/view/post/0/191174[View]
-. https://community.squadcast.com/view/post/0/191175[View]
-. https://community.squadcast.com/view/post/0/191176[View]
-. https://community.squadcast.com/view/post/0/191179[View]
-. https://community.squadcast.com/view/post/0/191238[View]
-. https://community.squadcast.com/view/post/0/191239[View]
-. https://community.squadcast.com/view/post/0/191243[View]
-. https://community.squadcast.com/view/post/0/191255[View]
-. https://community.squadcast.com/view/post/0/191258[View]
-. https://community.squadcast.com/view/post/0/191261[View]
-. https://community.squadcast.com/view/post/0/191264[View]
-. https://community.squadcast.com/view/post/0/191329[View]
-. https://community.squadcast.com/view/post/0/191331[View]
-. https://community.squadcast.com/view/post/0/191337[View]
-. https://community.squadcast.com/view/post/0/191344[View]
-. https://community.squadcast.com/view/post/0/191347[View]
-. https://community.squadcast.com/view/post/0/191350[View]
-. https://community.squadcast.com/view/post/0/191355[View]
-. https://community.squadcast.com/view/post/0/191359[View]
-. https://community.squadcast.com/view/post/0/191364[View]
-. https://community.squadcast.com/view/post/0/191365[View]
-. https://community.squadcast.com/view/post/0/191367[View]
-. https://community.squadcast.com/view/post/0/191369[View]
-. https://community.squadcast.com/view/post/0/191372[View]
-. https://community.squadcast.com/view/post/0/191373[View]
-. https://community.squadcast.com/view/post/0/191457[View]
-. https://community.squadcast.com/view/post/0/198594[View]
-. https://community.squadcast.com/view/post/0/207823[View]
+https://community.squadcast.com/view/knowledgebase/post/5625
+https://community.squadcast.com/view/knowledgebase/post/5638
+https://community.squadcast.com/view/knowledgebase/post/5626
+https://community.squadcast.com/view/knowledgebase/post/5698
+https://community.squadcast.com/view/knowledgebase/post/5629
+https://community.squadcast.com/view/knowledgebase/post/5631
+https://community.squadcast.com/view/knowledgebase/post/5630
+https://community.squadcast.com/view/knowledgebase/post/5640
+https://community.squadcast.com/view/knowledgebase/post/5637
+https://community.squadcast.com/view/knowledgebase/post/5632
+https://community.squadcast.com/view/knowledgebase/post/5633
+https://community.squadcast.com/view/knowledgebase/post/5634
+https://community.squadcast.com/view/knowledgebase/post/5699
+https://community.squadcast.com/view/knowledgebase/post/5635
+https://community.squadcast.com/view/knowledgebase/post/5697
+https://community.squadcast.com/view/knowledgebase/post/5627
+https://community.squadcast.com/view/knowledgebase/post/5628
+https://community.squadcast.com/view/knowledgebase/post/5636
+https://community.squadcast.com/view/knowledgebase/post/5639
+https://community.squadcast.com/view/knowledgebase/1219
+https://community.squadcast.com/view/knowledgebase/post/5282
+https://community.squadcast.com/view/knowledgebase/post/5303
+https://community.squadcast.com/view/knowledgebase/1389
+https://community.squadcast.com/view/challenge/5225/aid
+https://community.squadcast.com/view/challenge/5060/question/result
+https://community.squadcast.com/view/challenge/4441/aid
+https://community.squadcast.com/view/post/0/233192
+https://community.squadcast.com/view/challenge/5109/aid
+https://community.squadcast.com/view/challenge/5107/aid
+https://community.squadcast.com/view/post/0/204128
+https://community.squadcast.com/view/post/0/204130
+https://community.squadcast.com/view/post/0/204131
+https://community.squadcast.com/view/post/0/204134
+https://community.squadcast.com/view/post/0/204139
+https://community.squadcast.com/view/post/0/205426
+https://community.squadcast.com/view/post/0/227192
+https://community.squadcast.com/view/post/0/227246
+https://community.squadcast.com/view/post/0/228875
+https://community.squadcast.com/view/post/0/171082
+https://community.squadcast.com/view/post/0/192427
+https://community.squadcast.com/view/post/0/193122
+https://community.squadcast.com/view/post/0/200102
+https://community.squadcast.com/view/post/0/202204
+https://community.squadcast.com/view/post/0/202492
+https://community.squadcast.com/view/post/0/203707
+https://community.squadcast.com/view/post/0/207537
+https://community.squadcast.com/view/post/0/207542
+https://community.squadcast.com/view/post/0/207544
+https://community.squadcast.com/view/post/0/220027
+https://community.squadcast.com/view/home
+https://community.squadcast.com/view/box?boxId=talk001&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=GgeHn50iV&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=MsUA96QMD&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=challenge001&categoryIndex=1
+https://community.squadcast.com/view/box?boxId=event001&categoryIndex=1
+https://community.squadcast.com/view/box?boxId=knowledgeBase001&categoryIndex=99
+https://community.squadcast.com/view/post/0/191167
+https://community.squadcast.com/view/post/0/191170
+https://community.squadcast.com/view/post/0/191171
+https://community.squadcast.com/view/post/0/191174
+https://community.squadcast.com/view/post/0/191175
+https://community.squadcast.com/view/post/0/191176
+https://community.squadcast.com/view/post/0/191179
+https://community.squadcast.com/view/post/0/191238
+https://community.squadcast.com/view/post/0/191239
+https://community.squadcast.com/view/post/0/191243
+https://community.squadcast.com/view/post/0/191255
+https://community.squadcast.com/view/post/0/191258
+https://community.squadcast.com/view/post/0/191261
+https://community.squadcast.com/view/post/0/191264
+https://community.squadcast.com/view/post/0/191329
+https://community.squadcast.com/view/post/0/191331
+https://community.squadcast.com/view/post/0/191337
+https://community.squadcast.com/view/post/0/191344
+https://community.squadcast.com/view/post/0/191347
+https://community.squadcast.com/view/post/0/191350
+https://community.squadcast.com/view/post/0/191355
+https://community.squadcast.com/view/post/0/191359
+https://community.squadcast.com/view/post/0/191364
+https://community.squadcast.com/view/post/0/191365
+https://community.squadcast.com/view/post/0/191367
+https://community.squadcast.com/view/post/0/191369
+https://community.squadcast.com/view/post/0/191372
+https://community.squadcast.com/view/post/0/191373
+https://community.squadcast.com/view/post/0/191457
+https://community.squadcast.com/view/post/0/198594
+https://community.squadcast.com/view/post/0/207823
 
+https://community.squadcast.com/view/knowledgebase/1348
+https://community.squadcast.com/view/knowledgebase/post/5625
+https://community.squadcast.com/view/knowledgebase/post/5638
+https://community.squadcast.com/view/knowledgebase/post/5626
+https://community.squadcast.com/view/knowledgebase/post/5698
+https://community.squadcast.com/view/knowledgebase/post/5629
+https://community.squadcast.com/view/knowledgebase/post/5631
+https://community.squadcast.com/view/knowledgebase/post/5630
+https://community.squadcast.com/view/knowledgebase/post/5640
+https://community.squadcast.com/view/knowledgebase/post/5637
+https://community.squadcast.com/view/knowledgebase/post/5632
+https://community.squadcast.com/view/knowledgebase/post/5633
+https://community.squadcast.com/view/knowledgebase/post/5634
+https://community.squadcast.com/view/knowledgebase/post/5699
+https://community.squadcast.com/view/knowledgebase/post/5635
+https://community.squadcast.com/view/knowledgebase/post/5697
+https://community.squadcast.com/view/knowledgebase/post/5627
+https://community.squadcast.com/view/knowledgebase/post/5628
+https://community.squadcast.com/view/knowledgebase/post/5636
+https://community.squadcast.com/view/knowledgebase/post/5639
+https://community.squadcast.com/view/knowledgebase/1219
+https://community.squadcast.com/view/knowledgebase/post/5282
+https://community.squadcast.com/view/knowledgebase/post/5303
+https://community.squadcast.com/view/knowledgebase/1389
+https://community.squadcast.com/view/challenge/5225/aid
+https://community.squadcast.com/view/challenge/5060/question/result
+https://community.squadcast.com/view/challenge/4441/aid
+https://community.squadcast.com/view/post/0/233192
+https://community.squadcast.com/view/challenge/5109/aid
+https://community.squadcast.com/view/challenge/5107/aid
+https://community.squadcast.com/view/post/0/204128
+https://community.squadcast.com/view/post/0/204130
+https://community.squadcast.com/view/post/0/204131
+https://community.squadcast.com/view/post/0/204134
+https://community.squadcast.com/view/post/0/204139
+https://community.squadcast.com/view/post/0/205426
+https://community.squadcast.com/view/post/0/227192
+https://community.squadcast.com/view/post/0/227246
+https://community.squadcast.com/view/post/0/228875
+https://community.squadcast.com/view/post/0/171082
+https://community.squadcast.com/view/post/0/192427
+https://community.squadcast.com/view/post/0/193122
+https://community.squadcast.com/view/post/0/200102
+https://community.squadcast.com/view/post/0/202204
+https://community.squadcast.com/view/post/0/202492
+https://community.squadcast.com/view/post/0/203707
+https://community.squadcast.com/view/post/0/207537
+https://community.squadcast.com/view/post/0/207542
+https://community.squadcast.com/view/post/0/207544
+https://community.squadcast.com/view/post/0/220027
+https://community.squadcast.com/view/home
+https://community.squadcast.com/view/box?boxId=talk001&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=GgeHn50iV&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=MsUA96QMD&categoryIndex=99
+https://community.squadcast.com/view/box?boxId=challenge001&categoryIndex=1
+https://community.squadcast.com/view/box?boxId=event001&categoryIndex=1
+https://community.squadcast.com/view/box?boxId=knowledgeBase001&categoryIndex=99
+https://community.squadcast.com/view/post/0/191167
+[https://community.squadcast.com/view/post/0/191170](https://community.squadcast.com/view/post/0/191170#img0)
+https://community.squadcast.com/view/post/0/191171
+https://community.squadcast.com/view/post/0/191174
+https://community.squadcast.com/view/post/0/191175
+https://community.squadcast.com/view/post/0/191176
+https://community.squadcast.com/view/post/0/191179
+https://community.squadcast.com/view/post/0/191238
+https://community.squadcast.com/view/post/0/191239
+https://community.squadcast.com/view/post/0/191243
+https://community.squadcast.com/view/post/0/191255
+https://community.squadcast.com/view/post/0/191258
+https://community.squadcast.com/view/post/0/191261
+https://community.squadcast.com/view/post/0/191264
+https://community.squadcast.com/view/post/0/191329
+https://community.squadcast.com/view/post/0/191331
+https://community.squadcast.com/view/post/0/191337
+https://community.squadcast.com/view/post/0/191344
+https://community.squadcast.com/view/post/0/191347
+https://community.squadcast.com/view/post/0/191350
+https://community.squadcast.com/view/post/0/191355
+https://community.squadcast.com/view/post/0/191359
+https://community.squadcast.com/view/post/0/191364
+https://community.squadcast.com/view/post/0/191365
+https://community.squadcast.com/view/post/0/191367
+https://community.squadcast.com/view/post/0/191369
+https://community.squadcast.com/view/post/0/191372
+https://community.squadcast.com/view/post/0/191373
+https://community.squadcast.com/view/post/0/191457
+https://community.squadcast.com/view/post/0/198594
+https://community.squadcast.com/view/post/0/207823
